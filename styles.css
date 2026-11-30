@@ -58,7 +58,7 @@ nav ul {
 }
 
 #photos {
-    width: 15%;
+    width: 35%;
     display: flex;
     flex-direction: column;
     gap: 20px;
