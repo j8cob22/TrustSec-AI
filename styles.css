@@ -1,0 +1,125 @@
+#logo {
+    display: flex;
+    justify-content: left;
+    height: 100px;
+    width: 50px;
+
+}
+
+#labname {
+    text-align: center;
+    font-size: 48px;
+    font-style: italic;
+    text-shadow: 2px 2px 4px gray;
+}
+
+/* shortcut button function */
+html {
+    scroll-behavior: smooth;
+}
+
+nav a:hover {
+    color: yellow;
+}
+
+/* text properties */
+body {
+    font-family: Arial;
+    font-size: 24px;
+    line-height: 2;
+    /* wallpaper */
+    background-image: linear-gradient(#ffffff80, #ffffff80), url("background.jpg");
+    background-attachment: fixed;
+}
+
+/* title & shortcut button */
+#labname {
+    text-align: center;
+}
+
+nav ul {
+    display: flex;
+    justify-content: flex-end;
+    gap: 30px;
+}
+
+/* intro text & photos */
+.lab_layout {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+}
+
+.intro {
+    width: 65%;
+    gap: 20px;
+    box-shadow: 0 4px 40px lightblue;
+    padding: 20px;
+}
+
+#photos {
+    width: 35%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+#photos img {
+    width: 100%;
+    height: auto;
+    box-shadow: 0 4px 20px lightgoldenrodyellow;
+}
+
+/* prof info */
+.info_layout {
+    display: flex;
+    gap: 30px;
+}
+
+#about {
+    width: 60%;
+    border: 5px solid purple;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 4px 20px gray;
+}
+
+#about2 {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+#contact {
+    width: 35%;
+    border: 5px solid purple;
+    padding: 25px;
+    align-self: flex-start;
+    margin-top: 70px;
+    border-radius: 20px;
+    box-shadow: 0 4px 20px gray;
+}
+
+/* prof image */
+#prof {
+    width: 40%;
+    height: auto;
+    margin-top: -100px;
+}
+
+/* back to top button */
+button {
+    display: block;
+    background-color: white;
+    color: black;
+    padding: 10px;
+    border-radius: 15px;
+    border: 5px solid purple;
+     box-shadow: 0 4px 20px gray;
+    font-size: 40px;
+    font-family: Arial;
+    font-weight: bold;
+    margin-left: auto;
+    margin-top: -220px;
+    margin-right: 120px;
+}
